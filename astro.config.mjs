@@ -5,6 +5,5 @@ import tailwind from "@astrojs/tailwind";
 
 export default defineConfig({
   site: "https://karan-manikani.github.io",
-  base: "/console-log-my-life",
   integrations: [mdx(), sitemap(), tailwind()],
 });
